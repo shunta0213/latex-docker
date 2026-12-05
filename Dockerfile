@@ -1,4 +1,4 @@
-FROM paperist/texlive-ja@sha256:5fb62f7ae5114b1094bda4f2b825635a09a3bc57c104eeadbc2ec196559d1563
+FROM paperist/texlive-ja@sha256:e167378f71f77118bd4f121367d7a48571747a5e632e17ef3d354ace3463ff47
 
 ENV DEBIAN_FRONTEND=noninteractive
 
